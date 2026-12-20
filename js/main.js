@@ -119,8 +119,12 @@
     }
   }
 
-  // 3. Render de Testimonios (swipe nativo en móvil + grid en escritorio)
+  // 3. Render de Testimonios (slider horizontal en 1 fila con flechas + puntos + swipe)
   const testimonialsTrack = document.getElementById("testimonials-track");
+  const testimonialsPrev = document.getElementById("testimonials-prev");
+  const testimonialsNext = document.getElementById("testimonials-next");
+  const testimonialsDots = document.getElementById("testimonials-dots");
+
   if (testimonialsTrack && Array.isArray(cfg.testimonials)) {
     testimonialsTrack.innerHTML = cfg.testimonials
       .map(
@@ -139,6 +143,70 @@
     `
       )
       .join("");
+
+    const cards = Array.from(testimonialsTrack.querySelectorAll(".testimonial-card"));
+
+    function getStepWidth() {
+      if (!cards.length) return 320;
+      const style = window.getComputedStyle(testimonialsTrack);
+      const gap = parseFloat(style.columnGap || style.gap) || 16;
+      return cards[0].getBoundingClientRect().width + gap;
+    }
+
+    function buildDots() {
+      if (!testimonialsDots || !cards.length) return;
+      testimonialsDots.innerHTML = cards
+        .map(
+          (_, i) =>
+            `<button type="button" class="slider-dot${i === 0 ? " is-active" : ""}" aria-label="Ver testimonio ${i + 1}" data-slide-index="${i}"></button>`
+        )
+        .join("");
+
+      testimonialsDots.querySelectorAll(".slider-dot").forEach((dot) => {
+        dot.addEventListener("click", () => {
+          const idx = Number(dot.getAttribute("data-slide-index"));
+          testimonialsTrack.scrollTo({ left: idx * getStepWidth(), behavior: "smooth" });
+        });
+      });
+    }
+
+    function updateActiveDot() {
+      if (!testimonialsDots) return;
+      const step = getStepWidth();
+      const idx = Math.max(0, Math.min(cards.length - 1, Math.round(testimonialsTrack.scrollLeft / step)));
+      testimonialsDots.querySelectorAll(".slider-dot").forEach((dot, i) => {
+        dot.classList.toggle("is-active", i === idx);
+      });
+    }
+
+    buildDots();
+
+    if (testimonialsPrev) {
+      testimonialsPrev.addEventListener("click", () => {
+        if (testimonialsTrack.scrollLeft <= 10) {
+          testimonialsTrack.scrollTo({ left: testimonialsTrack.scrollWidth, behavior: "smooth" });
+        } else {
+          testimonialsTrack.scrollBy({ left: -getStepWidth(), behavior: "smooth" });
+        }
+      });
+    }
+
+    if (testimonialsNext) {
+      testimonialsNext.addEventListener("click", () => {
+        const maxScroll = testimonialsTrack.scrollWidth - testimonialsTrack.clientWidth - 10;
+        if (testimonialsTrack.scrollLeft >= maxScroll) {
+          testimonialsTrack.scrollTo({ left: 0, behavior: "smooth" });
+        } else {
+          testimonialsTrack.scrollBy({ left: getStepWidth(), behavior: "smooth" });
+        }
+      });
+    }
+
+    let scrollTimer;
+    testimonialsTrack.addEventListener("scroll", () => {
+      clearTimeout(scrollTimer);
+      scrollTimer = setTimeout(updateActiveDot, 60);
+    });
   }
 
   // 4. Pestañas interactivas de Oferta Académica (Villa Mérici / Experimental Mérici)
