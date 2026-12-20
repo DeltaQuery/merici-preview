@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="128x128" href="./assets/logos/favicon-opt1.png">
+  <link rel="apple-touch-icon" href="./assets/logos/favicon-opt1.png">
+
+  <title>Colegios Mérici de Maracaibo | Villa Mérici y Experimental Mérici</title>
+  <meta name="description" content="Colegios Mérici en la Urb. Sucre de Maracaibo: I.I.E.I. Villa Mérici (Inicial y Primaria) e Instituto Experimental Mérici (Bachillerato). Educación de excelencia desde 1983.">
+  <meta name="keywords" content="Colegios Mérici, Villa Mérici, Instituto Experimental Mérici, colegios en Maracaibo, educación inicial, primaria, bachillerato, Urbanización Sucre">
+
+  <!-- Tipografía editorial moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/styles.css">
+
+  <!-- Google Analytics (conservado del sitio original) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C5MC04GQZJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-C5MC04GQZJ');
+  </script>
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#inicio" class="brand-logo" aria-label="Colegios Mérici de Maracaibo — Inicio">
+        <img class="brand-logo__villa" src="./assets/logos/villa-merici-light.png" alt="Logo I.I.E.I. Villa Mérici">
+        <span class="brand-logo__sep" aria-hidden="true"></span>
+        <span class="brand-logo__exp">
+          <img class="brand-logo__exp-mark" src="./assets/logos/monograma-exp-navy.png" alt="Monograma Instituto Experimental Mérici">
+          <span class="brand-logo__exp-text">
+            <span class="brand-logo__exp-sup">Instituto Experimental</span>
+            <span class="brand-logo__exp-rule" aria-hidden="true"></span>
+            <span class="brand-logo__exp-main">MÉRICI</span>
+          </span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Navegación principal">
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#oferta" class="nav-link">Oferta Académica</a>
+        <a href="#admisiones" class="nav-link">Admisiones</a>
+        <a href="#comunidad" class="nav-link">Comunidad</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+        <div class="nav-menu__cta">
+          <!-- FASE 2: Descomentar cuando activemos el módulo de Consulta de Deuda + Reporte de Pagos
+          <a href="/pagos" class="btn btn--secondary btn--sm">Portal de Pagos</a>
+          -->
+          <a data-admissions-link href="https://linktr.ee/colegiosmerici" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">
+            Solicitar Admisión
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO BANNER ================= -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="eyebrow">Urb. Sucre · Maracaibo · Desde 1983</div>
+          <h1 class="hero__title">
+            Educar para la vida, formando <em>ciudadanos para el futuro</em>
+          </h1>
+          <p class="hero__subtitle">
+            <strong data-years>43</strong> años de trayectoria formando generaciones en Maracaibo. Acompañamos a tus hijos desde los 3 años hasta 5° Año de Bachillerato con trato cercano, excelencia académica, idiomas y robótica.
+          </p>
+          <div class="hero__actions">
+            <a data-admissions-link href="https://linktr.ee/colegiosmerici" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+              Solicitar Admisión
+            </a>
+            <a href="#oferta" class="btn btn--secondary">
+              Ver Oferta Académica
+            </a>
+          </div>
+          <div class="hero__meta">
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Inicial, Primaria y Bachillerato
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Atención personalizada · Idiomas y Robótica
+            </span>
+          </div>
+        </div>
+
+        <!-- Renderizado dinámico según SITE_CONFIG.hero.mode ("mosaic" o "rotating") -->
+        <div id="hero-media" class="hero__visual"></div>
+      </div>
+    </section>
+
+    <!-- ================= BARRA DE CONFIANZA ================= -->
+    <section class="trust-strip" aria-label="Datos clave de Colegios Mérici">
+      <div class="container trust-strip__grid">
+        <div class="trust-item">
+          <strong><span data-years>43</span>+ años</strong>
+          <span>de trayectoria desde 1983</span>
+        </div>
+        <div class="trust-item">
+          <strong>3 años a 5° Año</strong>
+          <span>formación continua completa</span>
+        </div>
+        <div class="trust-item">
+          <strong>2 Sedes</strong>
+          <span>en Urb. Sucre, Calles 63 y 64</span>
+        </div>
+        <div class="trust-item">
+          <strong>Idiomas y Robótica</strong>
+          <span>inglés, francés y tecnología</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HISTORIA Y LEGADO ================= -->
+    <section class="section" id="nosotros">
+      <div class="container">
+        <div class="legacy-top">
+          <div class="section-header" style="margin-bottom: 0;">
+            <div class="eyebrow">Quiénes Somos</div>
+            <h2>Una trayectoria familiar dedicada a educar para la vida</h2>
+            <p class="section-lead">
+              Desde 1983 acompañamos a generaciones de familias marabinas con una educación cercana, rigurosa y llena de valores en el corazón de la Urbanización Sucre.
+            </p>
+          </div>
+
+          <article class="anniversary-card">
+            <img data-anniversary-img src="./assets/logos/aniversario-43.png" alt="Emblema Aniversario Colegios Mérici">
+            <div>
+              <strong><span data-years>43</span> años de historia (1983 – <span data-current-year>2026</span>)</strong>
+              <p>Nuestro emblema fusiona la corona de Santa Ángela de Mérici con el monograma del Experimental Mérici como símbolo de una sola familia educativa.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="legacy-grid">
+          <div class="legacy-story">
+            <p>
+              La Organización Mérici fue fundada en <strong>1983</strong> por la <strong>Prof. Carmen Ocando</strong>, educadora de profunda vocación, iniciando actividades como <strong>Instituto Experimental Mérici</strong> en homenaje a Santa Ángela de Mérici.
+            </p>
+            <p>
+              En <strong>1987</strong>, junto con su hija la <strong>Prof. Christina Ramírez</strong>, fundaron <strong>Villa Mérici</strong> para dedicar un espacio pensado exclusivamente para la infancia (Educación Inicial y Primaria), manteniendo intacta la mística, cercanía y exigencia académica que nos caracteriza.
+            </p>
+            <p>
+              Así garantizamos entornos adaptados a cada etapa: los más pequeños se forman con seguridad y atención personalizada en <strong>Villa Mérici</strong>, y continúan su bachillerato en el <strong>Instituto Experimental Mérici</strong>, ubicado a solo una cuadra de distancia.
+            </p>
+
+            <blockquote class="legacy-highlight">
+              «Educar para la vida: aprender haciendo, con valores cívicos y morales que proyecten a cada alumno hacia un futuro seguro.»
+            </blockquote>
+          </div>
+
+          <div class="mv-cards">
+            <article class="mv-card">
+              <span class="mv-card__label">Nuestra Visión</span>
+              <p>
+                Consolidar nuestra filosofía de «educar para la vida» preparando a niños y jóvenes con una formación integral, progresista y experimental, fundamentada en la práctica de aprender haciendo y respaldada por un equipo comprometido con el éxito.
+              </p>
+            </article>
+            <article class="mv-card">
+              <span class="mv-card__label">Nuestra Misión</span>
+              <p>
+                Brindar la mejor formación integral utilizando como herramienta los valores cívicos y morales, los hábitos de trabajo y estudio, y una conciencia colectiva que forme seres críticos, constructivos y en búsqueda de la excelencia.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OFERTA ACADÉMICA (PESTAÑAS) ================= -->
+    <section class="section section--cream" id="oferta">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <div class="eyebrow">Oferta Académica</div>
+          <h2>Formación completa para cada etapa escolar</h2>
+          <p class="section-lead">
+            Selecciona el nivel de tu hijo para conocer nuestra metodología, actividades extracurriculares, instalaciones y acompañamiento.
+          </p>
+        </div>
+
+        <div class="campus-tabs" role="tablist" aria-label="Seleccionar institución">
+          <button class="campus-tab is-active" role="tab" aria-selected="true" data-tab-target="villa" id="tab-villa">
+            <strong>I.I.E.I. Villa Mérici</strong>
+            <span>Preescolar y Primaria · 3 a 12 años</span>
+          </button>
+          <button class="campus-tab" role="tab" aria-selected="false" data-tab-target="experimental" id="tab-experimental">
+            <strong>Experimental Mérici</strong>
+            <span>Bachillerato · 1° a 5° Año</span>
+          </button>
+        </div>
+
+        <!-- PANEL 1: VILLA MÉRICI -->
+        <div class="campus-panel" id="villa-merici" data-tab-panel="villa" role="tabpanel" aria-labelledby="tab-villa">
+          <div class="campus-panel__header">
+            <span class="campus-badge">Sede Calle 64 · Urb. Sucre</span>
+            <h3>I.I.E.I. Villa Mérici — Inicial y Primaria</h3>
+            <p>
+              El inicio de la formación mericista. Aulas diseñadas para la infancia donde cultivamos el desarrollo afectivo, intelectual y en valores desde los 3 años hasta 6° grado.
+            </p>
+          </div>
+
+          <div class="campus-panel__grid">
+            <div class="campus-block">
+              <h4>Etapas educativas</h4>
+              <p>
+                <strong>Educación Preescolar (3 a 6 años):</strong> Desarrollo físico, afectivo, social e intelectual en aulas acondicionadas y una base sólida de formación en valores.
+              </p>
+              <p>
+                <strong>Educación Primaria (6 a 12 años):</strong> Continuidad académica integral con metodologías orientadas a despertar talentos, hábitos de estudio e intereses propios.
+              </p>
+            </div>
+
+            <div class="campus-block">
+              <h4>Actividades extracurriculares</h4>
+              <div class="chip-list">
+                <span class="chip">Inglés</span>
+                <span class="chip">Robótica (desde 1er Grado)</span>
+                <span class="chip">Informática</span>
+                <span class="chip">Ajedrez</span>
+                <span class="chip">Música</span>
+                <span class="chip">Danza</span>
+              </div>
+            </div>
+
+            <div class="campus-block">
+              <h4>Instalaciones dedicadas</h4>
+              <ul class="check-list">
+                <li>Parque infantil y cafetín escolar</li>
+                <li>Laboratorios de informática y robótica</li>
+                <li>Salones de idiomas, ajedrez y música</li>
+                <li>Salón de usos múltiples (exposiciones y artes escénicas) y biblioteca</li>
+              </ul>
+            </div>
+
+            <div class="campus-block">
+              <h4>Acompañamiento integral</h4>
+              <ul class="check-list">
+                <li><strong>Atención personalizada:</strong> aulas de máximo 30 alumnos para conocer el ritmo, carácter y fortalezas de cada niño</li>
+                <li><strong>Apoyo psicológico y psicopedagógico:</strong> acompañamiento en lectoescritura, atención, hábitos de estudio, bienestar emocional y convivencia escolar</li>
+                <li><strong>Alianza cercana con la familia:</strong> comunicación directa y continua con los representantes</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- PANEL 2: EXPERIMENTAL MÉRICI -->
+        <div class="campus-panel" id="experimental-merici" data-tab-panel="experimental" role="tabpanel" aria-labelledby="tab-experimental" hidden>
+          <div class="campus-panel__header">
+            <span class="campus-badge">Sede Calle 63 · Urb. Sucre</span>
+            <h3>Instituto Experimental Mérici — Educación Media</h3>
+            <p>
+              Formación de bachillerato exigente y humana, orientada a potenciar el pensamiento crítico, el dominio de idiomas, la creatividad científica y la preparación universitaria.
+            </p>
+          </div>
+
+          <div class="campus-panel__grid">
+            <div class="campus-block">
+              <h4>Enfoque de Bachillerato (1° a 5° Año)</h4>
+              <ul class="check-list">
+                <li>Ambiente reflexivo que refuerza la disciplina y los valores institucionales</li>
+                <li>Personal docente universitario con seguimiento cercano a cada familia</li>
+                <li>Atención personalizada enfocada en liderazgo y vida universitaria</li>
+                <li>Laboratorios dotados para el desarrollo de proyectos viables</li>
+              </ul>
+            </div>
+
+            <div class="campus-block">
+              <h4>Formación complementaria y vanguardia</h4>
+              <div class="chip-list">
+                <span class="chip">Robótica (todos los niveles)</span>
+                <span class="chip">Inglés</span>
+                <span class="chip">Francés</span>
+                <span class="chip">Computación</span>
+                <span class="chip">Ajedrez</span>
+                <span class="chip">Estadística y Economía</span>
+              </div>
+              <p style="margin-top: 1rem;">
+                Buscamos que nuestros egresados dominen el inglés como segundo idioma y desarrollen herramientas analíticas y tecnológicas reales para su futuro profesional.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PILARES MERICISTAS ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <div class="eyebrow">Formación Mericista</div>
+          <h2>Nuestros tres pilares educativos</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <h3>Excelencia académica</h3>
+            <p>Programas rigurosos, docentes universitarios y laboratorios que preparan a nuestros estudiantes para destacar en la universidad y en la vida.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3>Desarrollo del talento</h3>
+            <p>A través de idiomas, robótica, ajedrez, música y actividades culturales, ayudamos a cada alumno a descubrir y potenciar sus capacidades.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Disciplina y valores</h3>
+            <p>Cultivamos respeto, responsabilidad, conciencia colectiva y hábitos de estudio junto a cada familia en un entorno seguro y cercano.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROCESO DE ADMISIÓN ================= -->
+    <section class="section section--indigo" id="admisiones">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <div class="eyebrow">Admisiones</div>
+          <h2>¿Cómo formar parte de la familia Mérici?</h2>
+          <p class="section-lead">
+            Un proceso claro y cercano para que conozcas nuestras instalaciones, equipo directivo y propuesta académica antes de decidir.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-card__num">01</div>
+            <h3>Contáctanos y agenda tu cita</h3>
+            <p>Escríbenos por WhatsApp o ingresa a nuestro enlace de admisiones indicando el nivel escolar de tu hijo (Inicial, Primaria o Bachillerato).</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card__num">02</div>
+            <h3>Conoce el colegio y nuestro equipo</h3>
+            <p>Te recibimos en Villa Mérici (Calle 64) o en Experimental Mérici (Calle 63) para recorrer las aulas y responder todas tus preguntas.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card__num">03</div>
+            <h3>Formaliza la inscripción</h3>
+            <p>Nuestro equipo de Secretaría te acompaña paso a paso con los recaudos y la incorporación de tu hijo al nuevo año escolar.</p>
+          </article>
+        </div>
+
+        <div class="admissions-cta">
+          <a data-admissions-link href="https://linktr.ee/colegiosmerici" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+            Iniciar Solicitud de Admisión
+          </a>
+          <a href="#contacto" class="btn btn--white-outline">
+            Ver teléfonos y sedes
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMUNIDAD EN INSTAGRAM ================= -->
+    <section class="section section--cream" id="comunidad">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <div class="eyebrow">Vida Escolar al Día</div>
+          <h2>Vive el día a día de nuestra comunidad</h2>
+          <p class="section-lead">
+            Compartimos constantemente actividades académicas, proyectos de robótica, eventos culturales y logros de nuestros estudiantes en Instagram.
+          </p>
+        </div>
+
+        <div class="ig-grid">
+          <article class="ig-card">
+            <div class="ig-card__cover">
+              <img src="./assets/hero/gallery_img48.jpg" alt="Vida escolar en I.I.E.I. Villa Mérici" loading="lazy">
+            </div>
+            <div class="ig-card__body">
+              <span class="ig-handle">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                <span data-villa-ig data-ig-handle>@villamerici</span>
+              </span>
+              <h3>I.I.E.I. Villa Mérici</h3>
+              <p>Proyectos de preescolar y primaria, actividades lúdicas, música, robótica infantil y momentos en comunidad.</p>
+              <a data-villa-ig href="https://www.instagram.com/villamerici/" target="_blank" rel="noopener noreferrer" class="btn btn--indigo btn--sm">
+                Ver Instagram de Villa Mérici
+              </a>
+            </div>
+          </article>
+
+          <article class="ig-card">
+            <div class="ig-card__cover">
+              <img src="./assets/hero/gallery_img42.jpg" alt="Actividades culturales en Instituto Experimental Mérici" loading="lazy">
+            </div>
+            <div class="ig-card__body">
+              <span class="ig-handle">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                <span data-experimental-ig data-ig-handle>@mericiexp</span>
+              </span>
+              <h3>Instituto Experimental Mérici</h3>
+              <p>Ferias culturales, laboratorios, robótica, idiomas, eventos de bachillerato y graduaciones mericistas.</p>
+              <a data-experimental-ig href="https://www.instagram.com/mericiexp/" target="_blank" rel="noopener noreferrer" class="btn btn--indigo btn--sm">
+                Ver Instagram de Experimental Mérici
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!--
+          OPCIONAL (FEED EN VIVO DE INSTAGRAM):
+          Si deseas mostrar las publicaciones en tiempo real aquí mismo sin depender de tokens que expiran,
+          puedes pegar aquí el snippet gratuito de Behold.so o Curator.io conectado a @villamerici y @mericiexp.
+        -->
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIOS + GOOGLE REVIEWS ================= -->
+    <section class="section" id="testimonios">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <div class="eyebrow">Voces Mericistas</div>
+          <h2>Generaciones que recomiendan nuestra educación</h2>
+          <p class="section-lead">
+            Lo que opinan quienes crecieron en nuestras aulas — muchos de ellos hoy padres de nuevos estudiantes mericistas.
+          </p>
+        </div>
+
+        <!-- Renderizado desde SITE_CONFIG.testimonials -->
+        <div class="testimonials-track" id="testimonials-track"></div>
+
+        <div class="google-reviews-banner">
+          <div class="google-reviews-banner__text">
+            <strong>¿Eres representante o exalumno? Comparte tu experiencia en Google</strong>
+            <p>Tus reseñas verificadas ayudan a nuevas familias en Maracaibo a conocer nuestras dos sedes.</p>
+          </div>
+          <div class="google-reviews-banner__actions">
+            <a data-villa-reviews href="https://www.google.com/maps/search/?api=1&query=UEP+Villa+Merici+Maracaibo" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">
+              Reseñas Villa Mérici
+            </a>
+            <a data-experimental-reviews href="https://www.google.com/maps/search/?api=1&query=Instituto+Experimental+Merici+Maracaibo" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">
+              Reseñas Experimental Mérici
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PREGUNTAS FRECUENTES ================= -->
+    <section class="section section--cream" id="faq">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <div class="eyebrow">Preguntas Frecuentes</div>
+          <h2>Resolvemos tus dudas principales</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>¿Desde qué edad aceptan ingresos y qué niveles ofrecen?</summary>
+            <div class="faq-item__body">
+              Acompañamos a nuestros estudiantes desde la sala de <strong>3 años</strong> en Educación Preescolar hasta <strong>5° Año de Bachillerato</strong>, cubriendo Inicial, Primaria y Educación Media completa.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Qué actividades extracurriculares e idiomas incluye la formación?</summary>
+            <div class="faq-item__body">
+              En Inicial y Primaria (Villa Mérici) los alumnos cursan Inglés, Robótica (desde 1er grado), Informática, Ajedrez, Música y Danza. En Bachillerato (Experimental Mérici) profundizan en Inglés, Francés, Robótica en todos los niveles, Computación, Ajedrez y Estadística y Economía.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Cómo puedo agendar una visita o solicitar admisión?</summary>
+            <div class="faq-item__body">
+              Puedes iniciar tu solicitud directamente desde el botón <strong>«Solicitar Admisión»</strong> o escribirnos por WhatsApp a la Secretaría correspondiente en la sección de Contacto más abajo.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Cuál es el horario de atención en Secretaría?</summary>
+            <div class="faq-item__body">
+              Atendemos de <strong>lunes a viernes, de 7:00 a.m. a 1:30 p.m.</strong> También puedes escribirnos por WhatsApp o correo electrónico para coordinar tu cita.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Cómo funcionan Villa Mérici y Experimental Mérici?</summary>
+            <div class="faq-item__body">
+              Para ofrecer espacios adaptados a cada edad, Educación Inicial y Primaria funcionan en <strong>I.I.E.I. Villa Mérici</strong> (Calle 64) y Bachillerato en el <strong>Instituto Experimental Mérici</strong> (Calle 63). Ambas instituciones están en la misma Urbanización Sucre, a <strong>una cuadra de distancia (aprox. 100–150 metros)</strong>, facilitando la transición continua de nuestros estudiantes.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEDES Y CONTACTO ================= -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <div class="eyebrow">Ubicación y Contacto</div>
+          <h2>Visítanos en la Urbanización Sucre</h2>
+          <p class="section-lead">
+            Nuestras instalaciones están ubicadas a solo una cuadra de distancia (menos de 2 minutos caminando). Comunícate directamente con la Secretaría correspondiente al nivel de tu hijo.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- SEDE 1: VILLA MÉRICI -->
+          <article class="campus-contact-card">
+            <iframe
+              class="campus-contact-card__map"
+              title="Mapa de ubicación I.I.E.I. Villa Mérici"
+              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5544.036815314764!2d-71.63617289425272!3d10.663712016927034!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x2deb7bbc477d254d!2sUEP%20VILLA%20MERICI!5e0!3m2!1ses!2sve!4v1641526787023!5m2!1ses!2sve"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="campus-contact-card__body">
+              <span class="campus-badge">Inicial y Primaria (3 a 12 años)</span>
+              <h3>I.I.E.I. Villa Mérici</h3>
+              <ul class="contact-meta">
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span data-villa-address>Urbanización Sucre, Calle 64, No. 26-87, Maracaibo.</span>
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span data-schedule>Lun – Vie · 7:00 a.m. – 1:30 p.m.</span>
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span>Secretaría: <a data-villa-phone href="tel:+584146880808">+58 414-6880808</a></span>
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  <span data-villa-emails></span>
+                </li>
+              </ul>
+              <div class="campus-contact-card__actions">
+                <a data-villa-whatsapp href="https://wa.me/584146880808" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">
+                  WhatsApp Villa Mérici
+                </a>
+                <a data-villa-ig href="https://www.instagram.com/villamerici/" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">
+                  Instagram
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- SEDE 2: EXPERIMENTAL MÉRICI -->
+          <article class="campus-contact-card">
+            <iframe
+              class="campus-contact-card__map"
+              title="Mapa de ubicación Instituto Experimental Mérici"
+              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5544.036815314764!2d-71.63617289425272!3d10.663712016927034!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x4fca3b71c338cf5f!2sInstituto%20Experimental%20%27%27M%C3%A9rici%27%27!5e0!3m2!1ses!2sve!4v1641528331706!5m2!1ses!2sve"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="campus-contact-card__body">
+              <span class="campus-badge">Bachillerato (1° a 5° Año)</span>
+              <h3>Instituto Experimental Mérici</h3>
+              <ul class="contact-meta">
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span data-experimental-address>Urbanización Sucre, Calle 63, No. 26-17, Maracaibo.</span>
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span data-schedule>Lun – Vie · 7:00 a.m. – 1:30 p.m.</span>
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span>Secretaría: <a data-experimental-phone href="tel:+584246103573">+58 424-6103573</a></span>
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  <span data-experimental-emails></span>
+                </li>
+              </ul>
+              <div class="campus-contact-card__actions">
+                <a data-experimental-whatsapp href="https://wa.me/584246103573" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">
+                  WhatsApp Experimental
+                </a>
+                <a data-experimental-ig href="https://www.instagram.com/mericiexp/" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">
+                  Instagram
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo brand-logo--dark" style="margin-bottom: 1rem;">
+            <img class="brand-logo__villa" src="./assets/logos/villa-merici-dark.png" alt="Logo I.I.E.I. Villa Mérici">
+            <span class="brand-logo__sep" aria-hidden="true"></span>
+            <span class="brand-logo__exp">
+              <img class="brand-logo__exp-mark" src="./assets/logos/monograma-exp-white.png" alt="Monograma Instituto Experimental Mérici">
+              <span class="brand-logo__exp-text">
+                <span class="brand-logo__exp-sup">Instituto Experimental</span>
+                <span class="brand-logo__exp-rule" aria-hidden="true"></span>
+                <span class="brand-logo__exp-main">MÉRICI</span>
+              </span>
+            </span>
+          </div>
+          <p>
+            Organización educativa con <span data-years>43</span> años formando ciudadanos íntegros en la Urbanización Sucre de Maracaibo.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#nosotros">Quiénes somos</a></li>
+            <li><a href="#villa-merici">I.I.E.I. Villa Mérici</a></li>
+            <li><a href="#experimental-merici">Experimental Mérici</a></li>
+            <li><a href="#admisiones">Admisiones</a></li>
+            <li><a href="#faq">Preguntas Frecuentes</a></li>
+            <li><a href="#contacto">Contacto y Sedes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Secretarías</h4>
+          <ul>
+            <li>Villa Mérici: <a data-villa-phone href="tel:+584146880808">+58 414-6880808</a></li>
+            <li>Exp. Mérici: <a data-experimental-phone href="tel:+584246103573">+58 424-6103573</a></li>
+            <li data-schedule>Lun – Vie · 7:00 a.m. – 1:30 p.m.</li>
+            <li>Urb. Sucre, Calles 63 y 64 · Maracaibo</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Copyright © <span data-current-year>2026</span> Colegios Mérici de Maracaibo. Todos los derechos reservados.</span>
+        <span>I.I.E.I. Villa Mérici · Instituto Experimental Mérici</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= BOTÓN FLOTANTE WHATSAPP ================= -->
+  <a data-whatsapp-link href="https://linktr.ee/colegiosmerici" target="_blank" rel="noopener noreferrer" class="whatsapp-fab" aria-label="Escríbenos por WhatsApp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.88 11.88 0 0 0 5.73 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.46-8.41zm-8.45 18.31h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.87 9.87 0 0 1-1.52-5.24c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.9-9.88 9.9zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

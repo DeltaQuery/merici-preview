@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="128x128" href="./assets/logos/favicon-opt1.png">
+  <title>Propuestas de Logo — Instituto Experimental Mérici & Aniversario</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #162459;
+      --navy-deep: #0f1940;
+      --gold: #f4c419;
+      --bg: #f6f7fb;
+      --ink: #1a2035;
+      --muted: #5a647e;
+      --border: rgba(22, 36, 89, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 2.5rem;
+    }
+
+    .eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      margin: 0 0 0.6rem;
+      font-family: "Playfair Display", serif;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      color: var(--navy);
+    }
+
+    .lead {
+      margin: 0;
+      color: var(--muted);
+      max-width: 720px;
+      line-height: 1.6;
+    }
+
+    .color-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 1rem;
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .swatch {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--navy);
+      display: inline-block;
+    }
+
+    .section-title {
+      font-family: "Playfair Display", serif;
+      font-size: 1.6rem;
+      color: var(--navy);
+      margin: 3rem 0 1.25rem;
+    }
+
+    .option-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 1.75rem;
+      margin-bottom: 1.75rem;
+      box-shadow: 0 8px 28px rgba(15, 25, 64, 0.06);
+    }
+
+    .option-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .option-head h2 {
+      margin: 0;
+      font-size: 1.15rem;
+      color: var(--navy);
+    }
+
+    .badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: #fef8e1;
+      color: var(--navy);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    .preview-grid {
+      display: grid;
+      gap: 1.25rem;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    }
+
+    .canvas {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 180px;
+      position: relative;
+      background: #ffffff;
+    }
+
+    .canvas--dark {
+      background: linear-gradient(135deg, var(--navy-deep), var(--navy));
+      border-color: transparent;
+    }
+
+    .canvas-label {
+      position: absolute;
+      top: 0.65rem;
+      left: 0.85rem;
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+
+    .canvas--dark .canvas-label {
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    /* Lockups */
+    .lockup-h {
+      display: flex;
+      align-items: center;
+      gap: 1.05rem;
+    }
+
+    .lockup-h img {
+      height: 68px;
+      width: auto;
+    }
+
+    .lockup-v {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.75rem;
+    }
+
+    .lockup-v img {
+      height: 76px;
+      width: auto;
+    }
+
+    .divider-gold {
+      width: 36px;
+      height: 2.5px;
+      background: var(--gold);
+      border-radius: 2px;
+      margin: 0.3rem 0;
+    }
+
+    .lockup-v .divider-gold {
+      margin-inline: auto;
+    }
+
+    /* Opción 1: Montserrat Moderna */
+    .opt1-sup {
+      font-family: "Montserrat", sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+    .opt1-main {
+      font-family: "Montserrat", sans-serif;
+      font-size: 2.05rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--navy);
+      line-height: 1;
+      margin-top: 0.12rem;
+    }
+
+    /* Opción 2: Playfair + Plus Jakarta */
+    .opt2-sup {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+    .opt2-main {
+      font-family: "Playfair Display", serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: var(--navy);
+      line-height: 1;
+      margin-top: 0.1rem;
+    }
+
+    /* Opción 3: Cinzel Universitaria */
+    .opt3-sup {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.64rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--navy);
+      line-height: 1.35;
+    }
+    .opt3-main {
+      font-family: "Cinzel", serif;
+      font-size: 2.15rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--navy);
+      line-height: 1.05;
+      margin-top: 0.1rem;
+    }
+
+    .canvas--dark .opt1-sup,
+    .canvas--dark .opt2-sup,
+    .canvas--dark .opt3-sup {
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .canvas--dark .opt1-main,
+    .canvas--dark .opt2-main,
+    .canvas--dark .opt3-main {
+      color: #ffffff;
+    }
+
+    /* Galería Aniversario 43, 44, 45 */
+    .anniv-grid {
+      display: grid;
+      gap: 1.25rem;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+
+    .anniv-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1.5rem;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(15, 25, 64, 0.05);
+    }
+
+    .anniv-card img {
+      max-height: 240px;
+      margin: 0 auto 1rem;
+      object-fit: contain;
+    }
+
+    .anniv-card strong {
+      display: block;
+      color: var(--navy);
+      font-size: 1rem;
+    }
+
+    .anniv-card span {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Simulación de pestañas de navegador para Favicons */
+    .favicon-grid {
+      display: grid;
+      gap: 1.25rem;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+
+    .favicon-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1.5rem;
+      box-shadow: 0 8px 24px rgba(15, 25, 64, 0.05);
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .favicon-card__head {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .favicon-card__head img {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(22, 36, 89, 0.18);
+    }
+
+    .favicon-card__head h3 {
+      margin: 0 0 0.2rem;
+      font-size: 1rem;
+      color: var(--navy);
+    }
+
+    .favicon-card__head p {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .tab-sim {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.55rem 0.85rem;
+      border-radius: 10px;
+      font-size: 0.78rem;
+      font-weight: 500;
+    }
+
+    .tab-sim img {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .tab-sim--dark {
+      background: #202124;
+      color: #e8eaed;
+    }
+
+    .tab-sim--light {
+      background: #dee1e6;
+      color: #202124;
+    }
+
+    .tab-sim__tag {
+      margin-left: auto;
+      font-size: 0.66rem;
+      opacity: 0.65;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow">Renovación de Identidad · Colegios Mérici</div>
+      <h1>Propuestas de Logo — Instituto Experimental Mérici</h1>
+      <p class="lead">
+        Conservamos <strong>100% intacto tu monograma geométrico original</strong>, renovando el morado apagado a un <strong>Azul Marino Institucional (#162459)</strong>, eliminando las comillas y corrigiendo la jerarquía para que <strong>MÉRICI</strong> se lea con fuerza en cualquier tamaño.
+      </p>
+      <div class="color-pill">
+        <span class="swatch"></span>
+        Azul Marino Institucional · #162459
+      </div>
+    </header>
+
+    <!-- OPCIÓN 1 -->
+    <section class="option-card">
+      <div class="option-head">
+        <h2>Opción 1 — Moderna Geométrica (Montserrat)</h2>
+        <span class="badge">Recomendada para web, redes y uniformes</span>
+      </div>
+      <div class="preview-grid">
+        <div class="canvas">
+          <span class="canvas-label">Horizontal</span>
+          <div class="lockup-h">
+            <img src="./assets/logos/monograma-exp-navy.png" alt="Monograma Experimental Mérici">
+            <div>
+              <div class="opt1-sup">Instituto Experimental</div>
+              <div class="divider-gold"></div>
+              <div class="opt1-main">MÉRICI</div>
+            </div>
+          </div>
+        </div>
+        <div class="canvas">
+          <span class="canvas-label">Vertical</span>
+          <div class="lockup-v">
+            <img src="./assets/logos/monograma-exp-navy.png" alt="Monograma Experimental Mérici">
+            <div>
+              <div class="opt1-sup">Instituto Experimental</div>
+              <div class="divider-gold"></div>
+              <div class="opt1-main">MÉRICI</div>
+            </div>
+          </div>
+        </div>
+        <div class="canvas canvas--dark">
+          <span class="canvas-label">Fondo Oscuro</span>
+          <div class="lockup-h">
+            <img src="./assets/logos/monograma-exp-white.png" alt="Monograma Experimental Mérici blanco">
+            <div>
+              <div class="opt1-sup">Instituto Experimental</div>
+              <div class="divider-gold"></div>
+              <div class="opt1-main">MÉRICI</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPCIÓN 2 -->
+    <section class="option-card">
+      <div class="option-head">
+        <h2>Opción 2 — Editorial Clásica (Playfair Display + Plus Jakarta Sans)</h2>
+        <span class="badge">Combina exacto con la nueva web</span>
+      </div>
+      <div class="preview-grid">
+        <div class="canvas">
+          <span class="canvas-label">Horizontal</span>
+          <div class="lockup-h">
+            <img src="./assets/logos/monograma-exp-navy.png" alt="Monograma Experimental Mérici">
+            <div>
+              <div class="opt2-sup">Instituto Experimental</div>
+              <div class="divider-gold"></div>
+              <div class="opt2-main">MÉRICI</div>
+            </div>
+          </div>
+        </div>
+        <div class="canvas">
+          <span class="canvas-label">Vertical</span>
+          <div class="lockup-v">
+            <img src="./assets/logos/monograma-exp-navy.png" alt="Monograma Experimental Mérici">
+            <div>
+              <div class="opt2-sup">Instituto Experimental</div>
+              <div class="divider-gold"></div>
+              <div class="opt2-main">MÉRICI</div>
+            </div>
+          </div>
+        </div>
+        <div class="canvas canvas--dark">
+          <span class="canvas-label">Fondo Oscuro</span>
+          <div class="lockup-h">
+            <img src="./assets/logos/monograma-exp-white.png" alt="Monograma Experimental Mérici blanco">
+            <div>
+              <div class="opt2-sup">Instituto Experimental</div>
+              <div class="divider-gold"></div>
+              <div class="opt2-main">MÉRICI</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPCIÓN 3 -->
+    <section class="option-card">
+      <div class="option-head">
+        <h2>Opción 3 — Universitaria / Heráldica (Cinzel + Plus Jakarta Sans)</h2>
+        <span class="badge">Estilo institución de tradición</span>
+      </div>
+      <div class="preview-grid">
+        <div class="canvas">
+          <span class="canvas-label">Horizontal (con U.E.)</span>
+          <div class="lockup-h">
+            <img src="./assets/logos/monograma-exp-navy.png" alt="Monograma Experimental Mérici">
+            <div>
+              <div class="opt3-sup">U.E. Instituto Experimental</div>
+              <div class="divider-gold"></div>
+              <div class="opt3-main">MÉRICI</div>
+            </div>
+          </div>
+        </div>
+        <div class="canvas">
+          <span class="canvas-label">Vertical</span>
+          <div class="lockup-v">
+            <img src="./assets/logos/monograma-exp-navy.png" alt="Monograma Experimental Mérici">
+            <div>
+              <div class="opt3-sup">U.E. Instituto Experimental</div>
+              <div class="divider-gold"></div>
+              <div class="opt3-main">MÉRICI</div>
+            </div>
+          </div>
+        </div>
+        <div class="canvas canvas--dark">
+          <span class="canvas-label">Fondo Oscuro</span>
+          <div class="lockup-h">
+            <img src="./assets/logos/monograma-exp-white.png" alt="Monograma Experimental Mérici blanco">
+            <div>
+              <div class="opt3-sup">U.E. Instituto Experimental</div>
+              <div class="divider-gold"></div>
+              <div class="opt3-main">MÉRICI</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="section-title">Propuestas de Favicon (Ícono de Pestaña · 16×16 px real)</h2>
+    <div class="favicon-grid">
+      <div class="favicon-card">
+        <div class="favicon-card__head">
+          <img src="./assets/logos/favicon-opt1.png" alt="Favicon Opción 1">
+          <div>
+            <h3>Opción 1 — Fondo Azul Marino (Corona inclinada)</h3>
+            <p>Monograma exacto en blanco + corona dorada (Recomendada)</p>
+          </div>
+        </div>
+        <div class="tab-sim tab-sim--dark">
+          <img src="./assets/logos/favicon-opt1.png" alt="">
+          <span>Colegios Mérici de Maracaibo</span>
+          <span class="tab-sim__tag">Oscuro</span>
+        </div>
+        <div class="tab-sim tab-sim--light">
+          <img src="./assets/logos/favicon-opt1.png" alt="">
+          <span>Colegios Mérici de Maracaibo</span>
+          <span class="tab-sim__tag">Claro</span>
+        </div>
+      </div>
+
+      <div class="favicon-card">
+        <div class="favicon-card__head">
+          <img src="./assets/logos/favicon-opt2.png" alt="Favicon Opción 2">
+          <div>
+            <h3>Opción 2 — Fondo Blanco + Colores Originales</h3>
+            <p>Tu arte exacto en azul y dorado sobre escudo blanco</p>
+          </div>
+        </div>
+        <div class="tab-sim tab-sim--dark">
+          <img src="./assets/logos/favicon-opt2.png" alt="">
+          <span>Colegios Mérici de Maracaibo</span>
+          <span class="tab-sim__tag">Oscuro</span>
+        </div>
+        <div class="tab-sim tab-sim--light">
+          <img src="./assets/logos/favicon-opt2.png" alt="">
+          <span>Colegios Mérici de Maracaibo</span>
+          <span class="tab-sim__tag">Claro</span>
+        </div>
+      </div>
+
+      <div class="favicon-card">
+        <div class="favicon-card__head">
+          <img src="./assets/logos/favicon-opt3.png" alt="Favicon Opción 3">
+          <div>
+            <h3>Opción 3 — Fondo Azul Marino (Corona centrada)</h3>
+            <p>Monograma exacto en blanco + corona centrada dorada</p>
+          </div>
+        </div>
+        <div class="tab-sim tab-sim--dark">
+          <img src="./assets/logos/favicon-opt3.png" alt="">
+          <span>Colegios Mérici de Maracaibo</span>
+          <span class="tab-sim__tag">Oscuro</span>
+        </div>
+        <div class="tab-sim tab-sim--light">
+          <img src="./assets/logos/favicon-opt3.png" alt="">
+          <span>Colegios Mérici de Maracaibo</span>
+          <span class="tab-sim__tag">Claro</span>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">Emblema Fusionado — 43, 44 y 45 Aniversario</h2>
+    <div class="anniv-grid">
+      <div class="anniv-card">
+        <img src="./assets/logos/aniversario-43.png" alt="43 Aniversario Colegios Mérici">
+        <strong>43 Aniversario (2026)</strong>
+        <span>aniversario-43.png</span>
+      </div>
+      <div class="anniv-card">
+        <img src="./assets/logos/aniversario-44.png" alt="44 Aniversario Colegios Mérici">
+        <strong>44 Aniversario (2027)</strong>
+        <span>aniversario-44.png</span>
+      </div>
+      <div class="anniv-card">
+        <img src="./assets/logos/aniversario-45.png" alt="45 Aniversario Colegios Mérici">
+        <strong>45 Aniversario (2028)</strong>
+        <span>aniversario-45.png</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
