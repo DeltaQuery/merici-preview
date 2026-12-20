@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="14" fill="#162459"/>
-  <rect x="3" y="3" width="58" height="58" rx="11.5" fill="none" stroke="#F4C419" stroke-width="2.5"/>
-  <!-- Monograma geométrico Mérici grande y limpio -->
-  <path d="M14 14 H24 L31.5 23 L32.5 14 H38.5 L40 22 L46 14 H50 V50 H41.5 V29 L36.5 34.5 V38 L39.5 35.5 V40.5 L36.5 43 V46.5 L32 51.5 L27.5 46.5 V32 L23.5 29.5 L22.5 28 V50 H14 Z" fill="#FFFFFF"/>
-</svg>

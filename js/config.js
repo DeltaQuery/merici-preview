@@ -88,7 +88,7 @@ window.SITE_CONFIG = {
       name: "Giovanni Sánchez",
       role: "Ex alumno y representante",
       quote: "Fue una gran experiencia. Muy buenos docentes, tanto así que mi hijo va a estudiar ahí. ¡Gracias Mérici!",
-      photo: "./assets/social-proof/giovannisanchez.jpeg"
+      photo: "./assets/social-proof/giovannisanchez.jpg"
     },
     {
       name: "María Vera",
@@ -106,7 +106,7 @@ window.SITE_CONFIG = {
       name: "Gabriel Rodríguez",
       role: "Ex alumno",
       quote: "Estudiar en el Mérici fue grato y estimulante. Personal docente capacitado y un programa de estudios muy completo.",
-      photo: "./assets/social-proof/gabrielrodriguez.jpeg"
+      photo: "./assets/social-proof/gabrielrodriguez.jpg"
     },
     {
       name: "Ananda Prato",
@@ -118,7 +118,7 @@ window.SITE_CONFIG = {
       name: "Víctor Figueredo",
       role: "Ex alumno",
       quote: "Años excelentes, donde crecí como persona y profesional. Mérici nos acogió y educó con amor y dedicación.",
-      photo: "./assets/social-proof/victorfigueredo.jpeg"
+      photo: "./assets/social-proof/victorfigueredo.jpg"
     }
   ]
 };
