@@ -115,6 +115,36 @@ ul {
   color: #ffffff;
 }
 
+.section--crown-watermark {
+  position: relative;
+  overflow: hidden;
+}
+
+.section--crown-watermark::before {
+  content: "";
+  position: absolute;
+  right: -40px;
+  top: 50%;
+  transform: translateY(-50%) rotate(-12deg);
+  width: min(460px, 75vw);
+  height: min(460px, 75vw);
+  background: url("../assets/logos/corona.png") no-repeat center / contain;
+  opacity: 0.06;
+  pointer-events: none;
+}
+
+.section--crown-watermark > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.crown-crest {
+  width: 34px;
+  height: auto;
+  margin: 0 auto 0.65rem;
+  opacity: 0.92;
+}
+
 .section--indigo h2,
 .section--indigo h3 {
   color: #ffffff;
