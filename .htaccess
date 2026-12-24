@@ -11,10 +11,21 @@
 <IfModule mod_rewrite.c>
 	RewriteEngine On
 
-	# Redirecciones limpias desde las URLs antiguas a las secciones de la nueva landing
-	RewriteRule ^quienes-somos(\.html)?$ /#nosotros [R=301,NE,L]
-	RewriteRule ^villamerici(\.html)?$ /#villa-merici [R=301,NE,L]
-	RewriteRule ^experimental(\.html)?$ /#experimental-merici [R=301,NE,L]
-	RewriteRule ^contactanos(\.html)?$ /#contacto [R=301,NE,L]
-	RewriteRule ^recursos(\.html)?$ /#faq [R=301,NE,L]
+	# Unificar www -> sin www (URL canónica única para SEO)
+	RewriteCond %{HTTP_HOST} ^www\.colegiosmerici\.com\.ve$ [NC]
+	RewriteRule ^(.*)$ https://colegiosmerici.com.ve/$1 [R=301,L]
+
+	# Redirecciones limpias 301 desde las URLs antiguas a las secciones de la nueva landing
+	RewriteRule ^quienes-somos(\.html)?$ https://colegiosmerici.com.ve/#nosotros [R=301,NE,L]
+	RewriteRule ^villamerici(\.html)?$ https://colegiosmerici.com.ve/#villa-merici [R=301,NE,L]
+	RewriteRule ^experimental(\.html)?$ https://colegiosmerici.com.ve/#experimental-merici [R=301,NE,L]
+	RewriteRule ^contactanos(\.html)?$ https://colegiosmerici.com.ve/#contacto [R=301,NE,L]
+	RewriteRule ^recursos(\.html)?$ https://colegiosmerici.com.ve/#faq [R=301,NE,L]
+</IfModule>
+
+# Evitar caché obsoleto en HTML para que las actualizaciones se vean al instante
+<IfModule mod_headers.c>
+	<FilesMatch "\.(html|htm)$">
+		Header set Cache-Control "no-cache, must-revalidate"
+	</FilesMatch>
 </IfModule>

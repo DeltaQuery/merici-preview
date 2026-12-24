@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /cgi-bin/
+Disallow: /_backup_2026/
+
+Sitemap: https://colegiosmerici.com.ve/sitemap.xml
